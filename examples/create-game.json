@@ -1,0 +1,11 @@
+{
+  "title": "Demo Game",
+  "studio": "My Studio",
+  "platform": "PC",
+  "genre": "RPG",
+  "releaseYear": 2026,
+  "ageRating": "12+",
+  "price": 299.0,
+  "coverUrl": "/covers/demo.png",
+  "description": "Test game"
+}

@@ -1,0 +1,10 @@
+databaseChangeLog:
+  - include:
+      file: 001-create-video-games.yaml
+      relativeToChangelogFile: true
+  - include:
+      file: 002-seed-video-games.yaml
+      relativeToChangelogFile: true
+  - include:
+      file: 003-view-and-function.yaml
+      relativeToChangelogFile: true

@@ -1,0 +1,305 @@
+databaseChangeLog:
+  - changeSet:
+      id: 002-seed-video-games
+      author: medvedskyi
+      changes:
+        - insert:
+            tableName: video_games
+            columns:
+              - column: {name: title, value: "Зоряний маршрут"}
+              - column: {name: studio, value: "Orion Byte"}
+              - column: {name: platform, value: "PC"}
+              - column: {name: genre, value: "RPG"}
+              - column: {name: release_year, valueNumeric: 2024}
+              - column: {name: age_rating, value: "12+"}
+              - column: {name: price, valueNumeric: 899.00}
+              - column: {name: cover_url, value: "https://placehold.co/400x500?text=Star+Voyage"}
+              - column: {name: description, value: "Космічна рольова пригода з дослідженням нових планет."}
+        - insert:
+            tableName: video_games
+            columns:
+              - column: {name: title, value: "Неоновий трек"}
+              - column: {name: studio, value: "Night Shift"}
+              - column: {name: platform, value: "PC"}
+              - column: {name: genre, value: "Гонки"}
+              - column: {name: release_year, valueNumeric: 2023}
+              - column: {name: age_rating, value: "7+"}
+              - column: {name: price, valueNumeric: 649.00}
+              - column: {name: cover_url, value: "https://placehold.co/400x500?text=Neon+Track"}
+              - column: {name: description, value: "Аркадні перегони нічним містом."}
+        - insert:
+            tableName: video_games
+            columns:
+              - column: {name: title, value: "Фортеця туманів"}
+              - column: {name: studio, value: "Northforge"}
+              - column: {name: platform, value: "PlayStation"}
+              - column: {name: genre, value: "Стратегія"}
+              - column: {name: release_year, valueNumeric: 2022}
+              - column: {name: age_rating, value: "12+"}
+              - column: {name: price, valueNumeric: 1099.00}
+              - column: {name: cover_url, value: "https://placehold.co/400x500?text=Mist+Fortress"}
+              - column: {name: description, value: "Покрокова стратегія з розбудовою фортеці."}
+        - insert:
+            tableName: video_games
+            columns:
+              - column: {name: title, value: "Острів вітрів"}
+              - column: {name: studio, value: "Blue Harbor"}
+              - column: {name: platform, value: "PC"}
+              - column: {name: genre, value: "Пригоди"}
+              - column: {name: release_year, valueNumeric: 2025}
+              - column: {name: age_rating, value: "7+"}
+              - column: {name: price, valueNumeric: 499.00}
+              - column: {name: cover_url, value: "https://placehold.co/400x500?text=Wind+Island"}
+              - column: {name: description, value: "Історія подорожі островами та пошуку скарбів."}
+        - insert:
+            tableName: video_games
+            columns:
+              - column: {name: title, value: "Лабораторія майбутнього"}
+              - column: {name: studio, value: "Pixel Lab"}
+              - column: {name: platform, value: "Xbox"}
+              - column: {name: genre, value: "Симулятор"}
+              - column: {name: release_year, valueNumeric: 2024}
+              - column: {name: age_rating, value: "3+"}
+              - column: {name: price, valueNumeric: 799.00}
+              - column: {name: cover_url, value: "https://placehold.co/400x500?text=Future+Lab"}
+              - column: {name: description, value: "Симулятор створення власної наукової лабораторії."}
+        - insert:
+            tableName: video_games
+            columns:
+              - column: {name: title, value: "Кришталева долина"}
+              - column: {name: studio, value: "Crystal Works"}
+              - column: {name: platform, value: "PC"}
+              - column: {name: genre, value: "RPG"}
+              - column: {name: release_year, valueNumeric: 2022}
+              - column: {name: age_rating, value: "12+"}
+              - column: {name: price, valueNumeric: 599.00}
+              - column: {name: cover_url, value: "/covers/game-6.png"}
+              - column: {name: description, value: "Навчальний запис каталогу: rpg, платформа PC."}
+        - insert:
+            tableName: video_games
+            columns:
+              - column: {name: title, value: "Північний рубіж"}
+              - column: {name: studio, value: "Northforge"}
+              - column: {name: platform, value: "Xbox"}
+              - column: {name: genre, value: "Стратегія"}
+              - column: {name: release_year, valueNumeric: 2025}
+              - column: {name: age_rating, value: "16+"}
+              - column: {name: price, valueNumeric: 1299.00}
+              - column: {name: cover_url, value: "/covers/game-7.png"}
+              - column: {name: description, value: "Навчальний запис каталогу: стратегія, платформа Xbox."}
+        - insert:
+            tableName: video_games
+            columns:
+              - column: {name: title, value: "Місячний рейс"}
+              - column: {name: studio, value: "Orion Byte"}
+              - column: {name: platform, value: "PC"}
+              - column: {name: genre, value: "Симулятор"}
+              - column: {name: release_year, valueNumeric: 2023}
+              - column: {name: age_rating, value: "7+"}
+              - column: {name: price, valueNumeric: 399.00}
+              - column: {name: cover_url, value: "/covers/game-8.png"}
+              - column: {name: description, value: "Навчальний запис каталогу: симулятор, платформа PC."}
+        - insert:
+            tableName: video_games
+            columns:
+              - column: {name: title, value: "Дорога крізь бурю"}
+              - column: {name: studio, value: "Night Shift"}
+              - column: {name: platform, value: "PlayStation"}
+              - column: {name: genre, value: "Гонки"}
+              - column: {name: release_year, valueNumeric: 2024}
+              - column: {name: age_rating, value: "7+"}
+              - column: {name: price, valueNumeric: 749.00}
+              - column: {name: cover_url, value: "/covers/game-9.png"}
+              - column: {name: description, value: "Навчальний запис каталогу: гонки, платформа PlayStation."}
+        - insert:
+            tableName: video_games
+            columns:
+              - column: {name: title, value: "Хроніки пісків"}
+              - column: {name: studio, value: "Blue Harbor"}
+              - column: {name: platform, value: "PC"}
+              - column: {name: genre, value: "RPG"}
+              - column: {name: release_year, valueNumeric: 2020}
+              - column: {name: age_rating, value: "12+"}
+              - column: {name: price, valueNumeric: 349.00}
+              - column: {name: cover_url, value: "/covers/game-10.png"}
+              - column: {name: description, value: "Навчальний запис каталогу: rpg, платформа PC."}
+        - insert:
+            tableName: video_games
+            columns:
+              - column: {name: title, value: "Таємниця маяка"}
+              - column: {name: studio, value: "Blue Harbor"}
+              - column: {name: platform, value: "Switch"}
+              - column: {name: genre, value: "Пригоди"}
+              - column: {name: release_year, valueNumeric: 2021}
+              - column: {name: age_rating, value: "7+"}
+              - column: {name: price, valueNumeric: 299.00}
+              - column: {name: cover_url, value: "/covers/game-11.png"}
+              - column: {name: description, value: "Навчальний запис каталогу: пригоди, платформа Switch."}
+        - insert:
+            tableName: video_games
+            columns:
+              - column: {name: title, value: "Місто механізмів"}
+              - column: {name: studio, value: "Pixel Lab"}
+              - column: {name: platform, value: "PC"}
+              - column: {name: genre, value: "Симулятор"}
+              - column: {name: release_year, valueNumeric: 2025}
+              - column: {name: age_rating, value: "3+"}
+              - column: {name: price, valueNumeric: 999.00}
+              - column: {name: cover_url, value: "/covers/game-12.png"}
+              - column: {name: description, value: "Навчальний запис каталогу: симулятор, платформа PC."}
+        - insert:
+            tableName: video_games
+            columns:
+              - column: {name: title, value: "Арена тіней"}
+              - column: {name: studio, value: "Shadow Works"}
+              - column: {name: platform, value: "PlayStation"}
+              - column: {name: genre, value: "Екшен"}
+              - column: {name: release_year, valueNumeric: 2024}
+              - column: {name: age_rating, value: "16+"}
+              - column: {name: price, valueNumeric: 1199.00}
+              - column: {name: cover_url, value: "/covers/game-13.png"}
+              - column: {name: description, value: "Навчальний запис каталогу: екшен, платформа PlayStation."}
+        - insert:
+            tableName: video_games
+            columns:
+              - column: {name: title, value: "Срібний ліс"}
+              - column: {name: studio, value: "Crystal Works"}
+              - column: {name: platform, value: "Switch"}
+              - column: {name: genre, value: "RPG"}
+              - column: {name: release_year, valueNumeric: 2023}
+              - column: {name: age_rating, value: "12+"}
+              - column: {name: price, valueNumeric: 699.00}
+              - column: {name: cover_url, value: "/covers/game-14.png"}
+              - column: {name: description, value: "Навчальний запис каталогу: rpg, платформа Switch."}
+        - insert:
+            tableName: video_games
+            columns:
+              - column: {name: title, value: "Шлях капітана"}
+              - column: {name: studio, value: "Orion Byte"}
+              - column: {name: platform, value: "Xbox"}
+              - column: {name: genre, value: "Пригоди"}
+              - column: {name: release_year, valueNumeric: 2026}
+              - column: {name: age_rating, value: "12+"}
+              - column: {name: price, valueNumeric: 1399.00}
+              - column: {name: cover_url, value: "/covers/game-15.png"}
+              - column: {name: description, value: "Навчальний запис каталогу: пригоди, платформа Xbox."}
+        - insert:
+            tableName: video_games
+            columns:
+              - column: {name: title, value: "Турбо ліга"}
+              - column: {name: studio, value: "Night Shift"}
+              - column: {name: platform, value: "PC"}
+              - column: {name: genre, value: "Гонки"}
+              - column: {name: release_year, valueNumeric: 2022}
+              - column: {name: age_rating, value: "7+"}
+              - column: {name: price, valueNumeric: 449.00}
+              - column: {name: cover_url, value: "/covers/game-16.png"}
+              - column: {name: description, value: "Навчальний запис каталогу: гонки, платформа PC."}
+        - insert:
+            tableName: video_games
+            columns:
+              - column: {name: title, value: "Вежа часу"}
+              - column: {name: studio, value: "Northforge"}
+              - column: {name: platform, value: "PC"}
+              - column: {name: genre, value: "Стратегія"}
+              - column: {name: release_year, valueNumeric: 2021}
+              - column: {name: age_rating, value: "12+"}
+              - column: {name: price, valueNumeric: 549.00}
+              - column: {name: cover_url, value: "/covers/game-17.png"}
+              - column: {name: description, value: "Навчальний запис каталогу: стратегія, платформа PC."}
+        - insert:
+            tableName: video_games
+            columns:
+              - column: {name: title, value: "Океанічна станція"}
+              - column: {name: studio, value: "Pixel Lab"}
+              - column: {name: platform, value: "Xbox"}
+              - column: {name: genre, value: "Симулятор"}
+              - column: {name: release_year, valueNumeric: 2024}
+              - column: {name: age_rating, value: "7+"}
+              - column: {name: price, valueNumeric: 849.00}
+              - column: {name: cover_url, value: "/covers/game-18.png"}
+              - column: {name: description, value: "Навчальний запис каталогу: симулятор, платформа Xbox."}
+        - insert:
+            tableName: video_games
+            columns:
+              - column: {name: title, value: "Схід дракона"}
+              - column: {name: studio, value: "Crystal Works"}
+              - column: {name: platform, value: "PlayStation"}
+              - column: {name: genre, value: "RPG"}
+              - column: {name: release_year, valueNumeric: 2025}
+              - column: {name: age_rating, value: "16+"}
+              - column: {name: price, valueNumeric: 1599.00}
+              - column: {name: cover_url, value: "/covers/game-19.png"}
+              - column: {name: description, value: "Навчальний запис каталогу: rpg, платформа PlayStation."}
+        - insert:
+            tableName: video_games
+            columns:
+              - column: {name: title, value: "Ритм міста"}
+              - column: {name: studio, value: "Beat Forge"}
+              - column: {name: platform, value: "Switch"}
+              - column: {name: genre, value: "Музична"}
+              - column: {name: release_year, valueNumeric: 2023}
+              - column: {name: age_rating, value: "3+"}
+              - column: {name: price, valueNumeric: 249.00}
+              - column: {name: cover_url, value: "/covers/game-20.png"}
+              - column: {name: description, value: "Навчальний запис каталогу: музична, платформа Switch."}
+        - insert:
+            tableName: video_games
+            columns:
+              - column: {name: title, value: "Рубіновий берег"}
+              - column: {name: studio, value: "Blue Harbor"}
+              - column: {name: platform, value: "PC"}
+              - column: {name: genre, value: "Пригоди"}
+              - column: {name: release_year, valueNumeric: 2022}
+              - column: {name: age_rating, value: "7+"}
+              - column: {name: price, valueNumeric: 379.00}
+              - column: {name: cover_url, value: "/covers/game-21.png"}
+              - column: {name: description, value: "Навчальний запис каталогу: пригоди, платформа PC."}
+        - insert:
+            tableName: video_games
+            columns:
+              - column: {name: title, value: "Нічний патруль"}
+              - column: {name: studio, value: "Shadow Works"}
+              - column: {name: platform, value: "Xbox"}
+              - column: {name: genre, value: "Екшен"}
+              - column: {name: release_year, valueNumeric: 2025}
+              - column: {name: age_rating, value: "16+"}
+              - column: {name: price, valueNumeric: 949.00}
+              - column: {name: cover_url, value: "/covers/game-22.png"}
+              - column: {name: description, value: "Навчальний запис каталогу: екшен, платформа Xbox."}
+        - insert:
+            tableName: video_games
+            columns:
+              - column: {name: title, value: "Космічний порт"}
+              - column: {name: studio, value: "Orion Byte"}
+              - column: {name: platform, value: "PC"}
+              - column: {name: genre, value: "Стратегія"}
+              - column: {name: release_year, valueNumeric: 2026}
+              - column: {name: age_rating, value: "12+"}
+              - column: {name: price, valueNumeric: 1499.00}
+              - column: {name: cover_url, value: "/covers/game-23.png"}
+              - column: {name: description, value: "Навчальний запис каталогу: стратегія, платформа PC."}
+        - insert:
+            tableName: video_games
+            columns:
+              - column: {name: title, value: "Гірський спуск"}
+              - column: {name: studio, value: "Night Shift"}
+              - column: {name: platform, value: "Switch"}
+              - column: {name: genre, value: "Гонки"}
+              - column: {name: release_year, valueNumeric: 2021}
+              - column: {name: age_rating, value: "7+"}
+              - column: {name: price, valueNumeric: 199.00}
+              - column: {name: cover_url, value: "/covers/game-24.png"}
+              - column: {name: description, value: "Навчальний запис каталогу: гонки, платформа Switch."}
+        - insert:
+            tableName: video_games
+            columns:
+              - column: {name: title, value: "Код мандрівника"}
+              - column: {name: studio, value: "Pixel Lab"}
+              - column: {name: platform, value: "PC"}
+              - column: {name: genre, value: "RPG"}
+              - column: {name: release_year, valueNumeric: 2026}
+              - column: {name: age_rating, value: "12+"}
+              - column: {name: price, valueNumeric: 1149.00}
+              - column: {name: cover_url, value: "/covers/game-25.png"}
+              - column: {name: description, value: "Навчальний запис каталогу: rpg, платформа PC."}
