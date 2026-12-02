@@ -1,0 +1,11 @@
+{
+  "title": "Updated Game",
+  "studio": "My Studio",
+  "platform": "PC",
+  "genre": "Strategy",
+  "releaseYear": 2026,
+  "ageRating": "12+",
+  "price": 349.0,
+  "coverUrl": "/covers/demo.png",
+  "description": "Updated description"
+}
