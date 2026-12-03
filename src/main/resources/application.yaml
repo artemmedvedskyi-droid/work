@@ -1,0 +1,15 @@
+server:
+  port: ${SERVER_PORT:8080}
+spring:
+  application:
+    name: medvedskyi-video-games
+  datasource:
+    url: ${DB_URL:jdbc:postgresql://localhost:5432/games}
+    username: ${DB_USER:games}
+    password: ${DB_PASSWORD:games}
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    open-in-view: false
+  liquibase:
+    change-log: classpath:db/changelog/db.changelog-master.yaml

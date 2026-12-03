@@ -1,0 +1,27 @@
+databaseChangeLog:
+  - changeSet:
+      id: 003-create-affordable-view
+      author: medvedskyi
+      changes:
+        - createView:
+            viewName: affordable_games
+            selectQuery: SELECT * FROM video_games WHERE price <= 700.00
+      rollback:
+        - dropView:
+            viewName: affordable_games
+  - changeSet:
+      id: 004-count-games-by-genre
+      author: medvedskyi
+      changes:
+        - sql:
+            splitStatements: false
+            sql: |
+              CREATE FUNCTION count_games_by_genre(p_genre text)
+              RETURNS bigint
+              LANGUAGE sql
+              STABLE
+              AS $$
+                SELECT count(*) FROM video_games WHERE lower(genre) = lower(p_genre);
+              $$;
+      rollback:
+        - sql: DROP FUNCTION count_games_by_genre(text)

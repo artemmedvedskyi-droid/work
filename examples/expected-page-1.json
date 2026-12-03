@@ -1,0 +1,88 @@
+{
+  "content": [
+    {
+      "id": 2,
+      "title": "Неоновий трек",
+      "studio": "Night Shift",
+      "platform": "PC",
+      "price": 649.0,
+      "coverUrl": "https://placehold.co/400x500?text=Neon+Track"
+    },
+    {
+      "id": 14,
+      "title": "Срібний ліс",
+      "studio": "Crystal Works",
+      "platform": "Switch",
+      "price": 699.0,
+      "coverUrl": "/covers/game-14.png"
+    },
+    {
+      "id": 9,
+      "title": "Дорога крізь бурю",
+      "studio": "Night Shift",
+      "platform": "PlayStation",
+      "price": 749.0,
+      "coverUrl": "/covers/game-9.png"
+    },
+    {
+      "id": 5,
+      "title": "Лабораторія майбутнього",
+      "studio": "Pixel Lab",
+      "platform": "Xbox",
+      "price": 799.0,
+      "coverUrl": "https://placehold.co/400x500?text=Future+Lab"
+    },
+    {
+      "id": 18,
+      "title": "Океанічна станція",
+      "studio": "Pixel Lab",
+      "platform": "Xbox",
+      "price": 849.0,
+      "coverUrl": "/covers/game-18.png"
+    },
+    {
+      "id": 1,
+      "title": "Зоряний маршрут",
+      "studio": "Orion Byte",
+      "platform": "PC",
+      "price": 899.0,
+      "coverUrl": "https://placehold.co/400x500?text=Star+Voyage"
+    },
+    {
+      "id": 22,
+      "title": "Нічний патруль",
+      "studio": "Shadow Works",
+      "platform": "Xbox",
+      "price": 949.0,
+      "coverUrl": "/covers/game-22.png"
+    },
+    {
+      "id": 12,
+      "title": "Місто механізмів",
+      "studio": "Pixel Lab",
+      "platform": "PC",
+      "price": 999.0,
+      "coverUrl": "/covers/game-12.png"
+    },
+    {
+      "id": 3,
+      "title": "Фортеця туманів",
+      "studio": "Northforge",
+      "platform": "PlayStation",
+      "price": 1099.0,
+      "coverUrl": "https://placehold.co/400x500?text=Mist+Fortress"
+    },
+    {
+      "id": 25,
+      "title": "Код мандрівника",
+      "studio": "Pixel Lab",
+      "platform": "PC",
+      "price": 1149.0,
+      "coverUrl": "/covers/game-25.png"
+    }
+  ],
+  "page": 1,
+  "size": 10,
+  "totalElements": 25,
+  "totalPages": 3
+}

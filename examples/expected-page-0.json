@@ -1,0 +1,88 @@
+{
+  "content": [
+    {
+      "id": 24,
+      "title": "Гірський спуск",
+      "studio": "Night Shift",
+      "platform": "Switch",
+      "price": 199.0,
+      "coverUrl": "/covers/game-24.png"
+    },
+    {
+      "id": 20,
+      "title": "Ритм міста",
+      "studio": "Beat Forge",
+      "platform": "Switch",
+      "price": 249.0,
+      "coverUrl": "/covers/game-20.png"
+    },
+    {
+      "id": 11,
+      "title": "Таємниця маяка",
+      "studio": "Blue Harbor",
+      "platform": "Switch",
+      "price": 299.0,
+      "coverUrl": "/covers/game-11.png"
+    },
+    {
+      "id": 10,
+      "title": "Хроніки пісків",
+      "studio": "Blue Harbor",
+      "platform": "PC",
+      "price": 349.0,
+      "coverUrl": "/covers/game-10.png"
+    },
+    {
+      "id": 21,
+      "title": "Рубіновий берег",
+      "studio": "Blue Harbor",
+      "platform": "PC",
+      "price": 379.0,
+      "coverUrl": "/covers/game-21.png"
+    },
+    {
+      "id": 8,
+      "title": "Місячний рейс",
+      "studio": "Orion Byte",
+      "platform": "PC",
+      "price": 399.0,
+      "coverUrl": "/covers/game-8.png"
+    },
+    {
+      "id": 16,
+      "title": "Турбо ліга",
+      "studio": "Night Shift",
+      "platform": "PC",
+      "price": 449.0,
+      "coverUrl": "/covers/game-16.png"
+    },
+    {
+      "id": 4,
+      "title": "Острів вітрів",
+      "studio": "Blue Harbor",
+      "platform": "PC",
+      "price": 499.0,
+      "coverUrl": "https://placehold.co/400x500?text=Wind+Island"
+    },
+    {
+      "id": 17,
+      "title": "Вежа часу",
+      "studio": "Northforge",
+      "platform": "PC",
+      "price": 549.0,
+      "coverUrl": "/covers/game-17.png"
+    },
+    {
+      "id": 6,
+      "title": "Кришталева долина",
+      "studio": "Crystal Works",
+      "platform": "PC",
+      "price": 599.0,
+      "coverUrl": "/covers/game-6.png"
+    }
+  ],
+  "page": 0,
+  "size": 10,
+  "totalElements": 25,
+  "totalPages": 3
+}
